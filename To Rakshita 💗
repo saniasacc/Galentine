@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For You 💖</title>
+  <style>
+    body {
+      background: linear-gradient(#ffd6e8, #fff);
+      font-family: 'Comic Sans MS', cursive;
+      text-align: center;
+      padding: 40px;
+    }
+    h1 {
+      color: #ff4d88;
+    }
+    .box {
+      background: white;
+      padding: 25px;
+      border-radius: 20px;
+      box-shadow: 0 0 20px pink;
+      max-width: 400px;
+      margin: auto;
+    }
+    button {
+      background: #ff4d88;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #ff1a66;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="box">
+    <h1>Hi Bestie 💕</h1>
+    <p>
+      This little page is just to remind you that  
+      you are loved, appreciated, and irreplaceable 🫶  
+    </p>
+
+    <p>
+      Thank you for being my safe place,  
+      my skincare partner,  
+      and my forever person 💖
+    </p>
+
+    <button onclick="alert('Happy Galentine’s Day 💐 You mean the world to me!')">
+      Click Me 🥹
+    </button>
+  </div>
+</body>
+</html>
